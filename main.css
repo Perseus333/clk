@@ -7,6 +7,11 @@
     --bg-alt-color: #254941; 
 }
 
+html, body {
+    overflow: hidden;
+    position: relative;
+}
+
 body {
     display: grid;
     align-content: center;
@@ -15,7 +20,6 @@ body {
     min-height: 100vh;
     margin: 0;
     background-color: var(--bg-color);
-    overflow: hidden;
 }
 
 .paused #alt-bg {
