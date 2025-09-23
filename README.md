@@ -1,5 +1,7 @@
 # CLK
 
+![App in Use](demo.png)
+
 A stopwatch. 
 Minimalist.
 Efficient. 
